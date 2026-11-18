@@ -263,4 +263,4 @@ Netlify es el único emisor real acordado para las notificaciones Push de Clima 
 
 **Clima G — Sistema de Notificaciones Push**
 
-Documentación técnica del proyecto.
+**Documentación técnica del proyecto.**
